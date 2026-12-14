@@ -1,5 +1,6 @@
 import React from "react";
 import { useUI } from "@/utils/ui";
+import { openCookieSettings } from "@/utils/consent";
 import { FaInstagram, FaFacebookSquare } from "react-icons/fa";
 
 const Footer = () => {
@@ -15,7 +16,15 @@ const Footer = () => {
             className="hover:text-white/80 active:text-white/60 hover:underline"
           >
             Refresh.hr
-          </a>
+          </a>{" "}
+          |{" "}
+          <button
+            type="button"
+            onClick={openCookieSettings}
+            className="hover:text-white/80 active:text-white/60 hover:underline"
+          >
+            {ui("footer.cookieSettings")}
+          </button>
         </span>
         <div className="flex items-center gap-3">
           <a

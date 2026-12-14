@@ -8,6 +8,7 @@ import {
 } from "@tanstack/react-query";
 import AccessibilitySettings from "@/components/shared/AccessibilitySettings";
 import ScrollToTop from "@/components/shared/ScrollToTop";
+import CookieConsent from "@/components/shared/CookieConsent";
 import { useRouter } from "next/router";
 import { useEffect } from "react";
 import axios from "axios";
@@ -66,6 +67,7 @@ export default function App({ Component, pageProps }: AppProps) {
           <AccessibilitySettings>
             <Component {...pageProps} />
             <ScrollToTop />
+            <CookieConsent />
           </AccessibilitySettings>
         </AnimatePresence>
       </Hydrate>
