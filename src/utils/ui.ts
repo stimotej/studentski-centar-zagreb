@@ -307,7 +307,7 @@ export const HR = {
   "footer.cookieSettings": "Postavke kolačića",
   "cookies.title": "Kolačići",
   "cookies.text":
-    "Koristimo analitičke kolačiće (Google Analytics) kako bismo saznali kako se stranica koristi i poboljšali je. Postavljaju se samo ako ih prihvatite. Odabir možete promijeniti bilo kada putem poveznice „Postavke kolačića” u podnožju stranice.",
+    "Koristimo analitičke kolačiće kako bismo saznali kako se stranica koristi i poboljšali je. Postavljaju se samo ako ih prihvatite. Odabir možete promijeniti bilo kada putem poveznice „Postavke kolačića” u podnožju stranice.",
   "cookies.policy": "Zaštita osobnih podataka",
   "cookies.accept": "Prihvati",
   "cookies.reject": "Odbij",
@@ -702,7 +702,7 @@ export const EN: Partial<Record<UIKey, string>> = {
   "footer.cookieSettings": "Cookie settings",
   "cookies.title": "Cookies",
   "cookies.text":
-    "We use analytics cookies (Google Analytics) to learn how the site is used and to improve it. They are set only if you accept them. You can change your choice at any time via “Cookie settings” at the bottom of the page.",
+    "We use analytics cookies to learn how the site is used and to improve it. They are set only if you accept them. You can change your choice at any time via “Cookie settings” at the bottom of the page.",
   "cookies.policy": "Personal data protection",
   "cookies.accept": "Accept",
   "cookies.reject": "Reject",
